@@ -1,0 +1,9 @@
+text,prediction,score,expected,match
+The project presentation went smoothly and the panel praised our MLflow pipeline design.,POSITIVE,0.9997,POSITIVE,True
+The campus cafeteria was completely out of coffee right before our morning machine learning lecture.,NEGATIVE,0.9994,NEGATIVE,True
+Our cloud compute instance booted instantly and the batch evaluation finished well ahead of schedule.,POSITIVE,0.9859,POSITIVE,True
+The metro train was delayed by over thirty minutes making several students late for the lab exam.,NEGATIVE,0.9993,NEGATIVE,True
+The new noise-canceling headphones made studying in the noisy common lounge completely effortless.,POSITIVE,0.952,POSITIVE,True
+The laptop trackpad started malfunctioning right when I was submitting the final assignment report.,NEGATIVE,0.9996,NEGATIVE,True
+The lab instructor gave very constructive feedback and extended office hours to help us debug.,POSITIVE,0.9899,POSITIVE,True
+The online submission portal crashed five minutes before the midnight deadline.,NEGATIVE,0.9997,NEGATIVE,True
