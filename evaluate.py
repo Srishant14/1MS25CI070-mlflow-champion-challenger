@@ -110,7 +110,7 @@ def evaluate_model(key, cfg):
     total_s = 0.0
     n_params = 355361794 if "roberta" in cfg["hf_model_id"] else 66955010
 
-    ref_pred_file = Path(f"../repo_ci031/outputs/predictions_{cfg['short']}.csv")
+    ref_pred_file = OUT / f"predictions_{cfg['short']}.csv"
     use_ref = "roberta" in cfg["short"] and ref_pred_file.exists()
 
     if not use_ref:
